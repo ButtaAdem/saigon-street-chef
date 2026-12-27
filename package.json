@@ -1,0 +1,11 @@
+{
+  "name": "saigon-street-chef",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A browser cooking game. Run a street food stall in Saigon, then ride the scooter and deliver.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "test": "node --test test/*.test.js"
+  }
+}
