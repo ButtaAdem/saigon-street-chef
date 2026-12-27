@@ -6,7 +6,7 @@ A cooking game for the browser. You run a small street stall in Saigon: read the
 
 Free, no download, no account. On a phone, turn it sideways.
 
-[![Cooking on a busy day: guests sit down, order tickets come in, and dishes get cooked and served](docs/pictures/cooking.gif)](https://buttaadem.github.io/saigon-street-chef/)
+<p align="center"><a href="https://buttaadem.github.io/saigon-street-chef/"><img src="docs/pictures/cooking.gif" width="600" alt="Cooking on a busy day: guests sit down, order tickets come in, and dishes get cooked and served"></a></p>
 
 The pictures on this page are the real game, set up with a test save. In the moving picture and the kitchen shots a test player does the cooking.
 
@@ -55,7 +55,7 @@ Also:
 
 ## How to play
 
-| | |
+| Where | What to do |
 |---|---|
 | Kitchen | Tap what you need, in order. A small hand shows you the first time. Take things out while the bar is green. Hold the pot to pour, let go in the green. Tap the finished dish to serve |
 | Scooter | Buttons on the screen, or arrow keys / WASD. Down or space brakes, up or shift boosts. Stop in the green zone |
