@@ -102,6 +102,7 @@ Three shelves: kitchen upgrades, pretty things and helpers.
 <table>
 <tr><td width="33%" valign="top"><img src="docs/pictures/shop-kitchen.jpg" alt="Game screen: Kitchen: pot, grill, bánh mì cart, coffee phins and more"><br><sub>Kitchen: pot, grill, bánh mì cart, coffee phins and more</sub></td><td width="33%" valign="top"><img src="docs/pictures/shop-decor.jpg" alt="Game screen: Pretty things: each makes guests wait 2% longer"><br><sub>Pretty things: each makes guests wait 2% longer</sub></td><td width="33%" valign="top"><img src="docs/pictures/shop-boost.jpg" alt="Game screen: Helpers: speed chili, tea freeze, cash ticket"><br><sub>Helpers: speed chili, tea freeze, cash ticket</sub></td></tr>
 </table>
+
 ### What the upgrades look like
 
 Almost every upgrade shows in the kitchen. Same level, three stalls.
@@ -133,6 +134,7 @@ Six regulars have a name, a favourite dish and a story that opens as they like y
 <tr><td width="50%" valign="top"><img src="docs/pictures/endless.jpg" alt="Game screen: Endless kitchen: three hearts, no end"><br><sub>Endless kitchen: three hearts, no end</sub></td><td width="50%" valign="top"><img src="docs/pictures/pause.jpg" alt="Game screen: Pause"><br><sub>Pause</sub></td></tr>
 <tr><td width="50%" valign="top"><img src="docs/pictures/settings.jpg" alt="Game screen: Settings: language, music, sound, less motion, full screen"><br><sub>Settings: language, music, sound, less motion, full screen</sub></td><td width="50%" valign="top"><img src="docs/pictures/credits.jpg" alt="Game screen: Song credits"><br><sub>Song credits</sub></td></tr>
 </table>
+
 ## The eight dishes
 
 Each page comes from the recipe book inside the game. "In the green" means: let the bar reach the green part, then act.
