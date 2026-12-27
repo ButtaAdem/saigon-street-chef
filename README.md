@@ -62,7 +62,7 @@ The pictures on this page are the game itself, set up with a test save (and a fe
 The title has Play, the language button and Two Players. On the very first level a hand shows each tap.
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/title.jpg" alt="Title screen"><br><sub>Title screen</sub></td><td width="50%" valign="top"><img src="docs/pictures/first-level.jpg" alt="First level: everything goes dark except what to tap"><br><sub>First level: everything goes dark except what to tap</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/title.jpg" alt="Game screen: Title screen"><br><sub>Title screen</sub></td><td width="50%" valign="top"><img src="docs/pictures/first-level.jpg" alt="Game screen: First level: everything goes dark except what to tap"><br><sub>First level: everything goes dark except what to tap</sub></td></tr>
 </table>
 
 ### On a phone
@@ -76,7 +76,7 @@ Works with a finger or a mouse, best on a phone held sideways.
 Each place has its own page of 15 levels. The bar at the bottom opens the special of the day, endless kitchen, endless ride, friends, badges, the recipe book, settings and the shop.
 
 <table>
-<tr><td width="33%" valign="top"><img src="docs/pictures/map-alley.jpg" alt="The Alley, levels 1 to 15"><br><sub>The Alley, levels 1 to 15</sub></td><td width="33%" valign="top"><img src="docs/pictures/map-market.jpg" alt="The Market, levels 16 to 30"><br><sub>The Market, levels 16 to 30</sub></td><td width="33%" valign="top"><img src="docs/pictures/map-river.jpg" alt="The Riverside, levels 31 to 45"><br><sub>The Riverside, levels 31 to 45</sub></td></tr>
+<tr><td width="33%" valign="top"><img src="docs/pictures/map-alley.jpg" alt="Game screen: The Alley, levels 1 to 15"><br><sub>The Alley, levels 1 to 15</sub></td><td width="33%" valign="top"><img src="docs/pictures/map-market.jpg" alt="Game screen: The Market, levels 16 to 30"><br><sub>The Market, levels 16 to 30</sub></td><td width="33%" valign="top"><img src="docs/pictures/map-river.jpg" alt="Game screen: The Riverside, levels 31 to 45"><br><sub>The Riverside, levels 31 to 45</sub></td></tr>
 </table>
 
 ### Before a level
@@ -84,7 +84,7 @@ Each place has its own page of 15 levels. The bar at the bottom opens the specia
 The card shows what is on the menu, who is coming and the money needed for one, two and three stars. **Cosy mode** turns off the clock: nobody leaves and nothing burns. The **special of the day** gives a gift.
 
 <table>
-<tr><td width="33%" valign="top"><img src="docs/pictures/level-card.jpg" alt="A scooter level card"><br><sub>A scooter level card</sub></td><td width="33%" valign="top"><img src="docs/pictures/cosy-card.jpg" alt="Cosy mode switched on"><br><sub>Cosy mode switched on</sub></td><td width="33%" valign="top"><img src="docs/pictures/special.jpg" alt="Special of the day"><br><sub>Special of the day</sub></td></tr>
+<tr><td width="33%" valign="top"><img src="docs/pictures/level-card.jpg" alt="Game screen: A scooter level card"><br><sub>A scooter level card</sub></td><td width="33%" valign="top"><img src="docs/pictures/cosy-card.jpg" alt="Game screen: Cosy mode switched on"><br><sub>Cosy mode switched on</sub></td><td width="33%" valign="top"><img src="docs/pictures/special.jpg" alt="Game screen: Special of the day"><br><sub>Special of the day</sub></td></tr>
 </table>
 
 ### After a level
@@ -92,7 +92,7 @@ The card shows what is on the menu, who is coming and the money needed for one, 
 Three stars, a gift and your numbers. If you miss, you keep the money and see how close you were.
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/win.jpg" alt="Level done, three stars"><br><sub>Level done, three stars</sub></td><td width="50%" valign="top"><img src="docs/pictures/lost.jpg" alt="Not today: what was missing"><br><sub>Not today: what was missing</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/win.jpg" alt="Game screen: Level done, three stars"><br><sub>Level done, three stars</sub></td><td width="50%" valign="top"><img src="docs/pictures/lost.jpg" alt="Game screen: Not today: what was missing"><br><sub>Not today: what was missing</sub></td></tr>
 </table>
 
 ### Cô Ba's shop
@@ -100,14 +100,14 @@ Three stars, a gift and your numbers. If you miss, you keep the money and see ho
 Three shelves: kitchen upgrades, pretty things and helpers.
 
 <table>
-<tr><td width="33%" valign="top"><img src="docs/pictures/shop-kitchen.jpg" alt="Kitchen: pot, grill, bánh mì cart, coffee phins and more"><br><sub>Kitchen: pot, grill, bánh mì cart, coffee phins and more</sub></td><td width="33%" valign="top"><img src="docs/pictures/shop-decor.jpg" alt="Pretty things: each makes guests wait 2% longer"><br><sub>Pretty things: each makes guests wait 2% longer</sub></td><td width="33%" valign="top"><img src="docs/pictures/shop-boost.jpg" alt="Helpers: speed chili, tea freeze, cash ticket"><br><sub>Helpers: speed chili, tea freeze, cash ticket</sub></td></tr>
+<tr><td width="33%" valign="top"><img src="docs/pictures/shop-kitchen.jpg" alt="Game screen: Kitchen: pot, grill, bánh mì cart, coffee phins and more"><br><sub>Kitchen: pot, grill, bánh mì cart, coffee phins and more</sub></td><td width="33%" valign="top"><img src="docs/pictures/shop-decor.jpg" alt="Game screen: Pretty things: each makes guests wait 2% longer"><br><sub>Pretty things: each makes guests wait 2% longer</sub></td><td width="33%" valign="top"><img src="docs/pictures/shop-boost.jpg" alt="Game screen: Helpers: speed chili, tea freeze, cash ticket"><br><sub>Helpers: speed chili, tea freeze, cash ticket</sub></td></tr>
 </table>
 ### What the upgrades look like
 
 Almost every upgrade shows in the kitchen. Same level, three stalls.
 
 <table>
-<tr><td width="33%" valign="top"><img src="docs/pictures/upgrades-none.jpg" alt="Nothing bought"><br><sub>Nothing bought</sub></td><td width="33%" valign="top"><img src="docs/pictures/upgrades-half.jpg" alt="Halfway"><br><sub>Halfway</sub></td><td width="33%" valign="top"><img src="docs/pictures/upgrades-full.jpg" alt="Everything"><br><sub>Everything</sub></td></tr>
+<tr><td width="33%" valign="top"><img src="docs/pictures/upgrades-none.jpg" alt="Game screen: Nothing bought"><br><sub>Nothing bought</sub></td><td width="33%" valign="top"><img src="docs/pictures/upgrades-half.jpg" alt="Game screen: Halfway"><br><sub>Halfway</sub></td><td width="33%" valign="top"><img src="docs/pictures/upgrades-full.jpg" alt="Game screen: Everything"><br><sub>Everything</sub></td></tr>
 </table>
 
 ### Decor and holidays
@@ -116,7 +116,7 @@ The decor stands in the street. The game also dresses up for Christmas and Tết
 
 <p align="center"><img src="docs/pictures/decor-all.jpg" width="760" alt="The stall with all eight pretty things"></p>
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/season-xmas.jpg" alt="December: tree and Santa hats"><br><sub>December: tree and Santa hats</sub></td><td width="50%" valign="top"><img src="docs/pictures/season-tet.jpg" alt="Tết: apricot blossoms and lucky envelopes"><br><sub>Tết: apricot blossoms and lucky envelopes</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/season-xmas.jpg" alt="Game screen: December: tree and Santa hats"><br><sub>December: tree and Santa hats</sub></td><td width="50%" valign="top"><img src="docs/pictures/season-tet.jpg" alt="Game screen: Tết: apricot blossoms and lucky envelopes"><br><sub>Tết: apricot blossoms and lucky envelopes</sub></td></tr>
 </table>
 
 ### Friends and badges
@@ -124,14 +124,14 @@ The decor stands in the street. The game also dresses up for Christmas and Tết
 Six regulars have a name, a favourite dish and a story that opens as they like you more: Bé Na, Anh Tuấn, Cô Hoa, Chú Minh, Ben and Ông Tư. There are 20 badges.
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/friends.jpg" alt="Friends of the stall"><br><sub>Friends of the stall</sub></td><td width="50%" valign="top"><img src="docs/pictures/badges.jpg" alt="Badges"><br><sub>Badges</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/friends.jpg" alt="Game screen: Friends of the stall"><br><sub>Friends of the stall</sub></td><td width="50%" valign="top"><img src="docs/pictures/badges.jpg" alt="Game screen: Badges"><br><sub>Badges</sub></td></tr>
 </table>
 
 ### Endless, pause and settings
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/endless.jpg" alt="Endless kitchen: three hearts, no end"><br><sub>Endless kitchen: three hearts, no end</sub></td><td width="50%" valign="top"><img src="docs/pictures/pause.jpg" alt="Pause"><br><sub>Pause</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="docs/pictures/settings.jpg" alt="Settings: language, music, sound, less motion, full screen"><br><sub>Settings: language, music, sound, less motion, full screen</sub></td><td width="50%" valign="top"><img src="docs/pictures/credits.jpg" alt="Song credits"><br><sub>Song credits</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/endless.jpg" alt="Game screen: Endless kitchen: three hearts, no end"><br><sub>Endless kitchen: three hearts, no end</sub></td><td width="50%" valign="top"><img src="docs/pictures/pause.jpg" alt="Game screen: Pause"><br><sub>Pause</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/settings.jpg" alt="Game screen: Settings: language, music, sound, less motion, full screen"><br><sub>Settings: language, music, sound, less motion, full screen</sub></td><td width="50%" valign="top"><img src="docs/pictures/credits.jpg" alt="Game screen: Song credits"><br><sub>Song credits</sub></td></tr>
 </table>
 ## The eight dishes
 
@@ -176,20 +176,20 @@ Three places, seen at different hours. The Riverside also has rain.
 ### The Alley
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/place-alley.jpg" alt="Day"><br><sub>Day</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-alley-night.jpg" alt="Night, with string lights and lanterns"><br><sub>Night, with string lights and lanterns</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/place-alley.jpg" alt="Game screen: Day"><br><sub>Day</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-alley-night.jpg" alt="Game screen: Night, with string lights and lanterns"><br><sub>Night, with string lights and lanterns</sub></td></tr>
 </table>
 
 ### The Market
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/place-market-day.jpg" alt="Day"><br><sub>Day</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-market-night.jpg" alt="Night"><br><sub>Night</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/place-market-day.jpg" alt="Game screen: Day"><br><sub>Day</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-market-night.jpg" alt="Game screen: Night"><br><sub>Night</sub></td></tr>
 </table>
 
 ### The Riverside
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/place-river-day.jpg" alt="Day"><br><sub>Day</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-river-sunset.jpg" alt="Sunset"><br><sub>Sunset</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="docs/pictures/place-river-night.jpg" alt="Night"><br><sub>Night</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-river-rain.jpg" alt="Rain"><br><sub>Rain</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/place-river-day.jpg" alt="Game screen: Day"><br><sub>Day</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-river-sunset.jpg" alt="Game screen: Sunset"><br><sub>Sunset</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/place-river-night.jpg" alt="Game screen: Night"><br><sub>Night</sub></td><td width="50%" valign="top"><img src="docs/pictures/place-river-rain.jpg" alt="Game screen: Rain"><br><sub>Rain</sub></td></tr>
 </table>
 
 ## Rides
@@ -198,8 +198,8 @@ Three places, seen at different hours. The Riverside also has rain.
 
 <p align="center"><img src="docs/pictures/ride.gif" width="600" alt="Riding the green scooter down a night street"></p>
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/ride-alley.jpg" alt="Alley streets"><br><sub>Alley streets</sub></td><td width="50%" valign="top"><img src="docs/pictures/ride-market.jpg" alt="Past the market"><br><sub>Past the market</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="docs/pictures/ride-river.jpg" alt="Along the river"><br><sub>Along the river</sub></td><td width="50%" valign="top"><img src="docs/pictures/ride-night.jpg" alt="City of lights"><br><sub>City of lights</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/ride-alley.jpg" alt="Game screen: Alley streets"><br><sub>Alley streets</sub></td><td width="50%" valign="top"><img src="docs/pictures/ride-market.jpg" alt="Game screen: Past the market"><br><sub>Past the market</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/ride-river.jpg" alt="Game screen: Along the river"><br><sub>Along the river</sub></td><td width="50%" valign="top"><img src="docs/pictures/ride-night.jpg" alt="Game screen: City of lights"><br><sub>City of lights</sub></td></tr>
 </table>
 
 ## Two players
@@ -208,7 +208,7 @@ One screen, two halves, one pot of money. The cook fills boxes, the rider takes 
 
 <p align="center"><img src="docs/pictures/duo.gif" width="640" alt="Two players: cooking on the left while the other half gets ready to ride"></p>
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/duo-card.jpg" alt="Three two-player levels"><br><sub>Three two-player levels</sub></td><td width="50%" valign="top"><img src="docs/pictures/duo-play.jpg" alt="Cook on the left, rider on the right"><br><sub>Cook on the left, rider on the right</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/duo-card.jpg" alt="Game screen: Three two-player levels"><br><sub>Three two-player levels</sub></td><td width="50%" valign="top"><img src="docs/pictures/duo-play.jpg" alt="Game screen: Cook on the left, rider on the right"><br><sub>Cook on the left, rider on the right</sub></td></tr>
 </table>
 
 ## How I built it
@@ -228,9 +228,9 @@ My mockups were AI-made pictures from my design doc. The art pipeline sharpens t
 This is the real art of the Alley, added one layer at a time.
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/layer-1.jpg" alt="1. The street far away"><br><sub>1. The street far away</sub></td><td width="50%" valign="top"><img src="docs/pictures/layer-2.jpg" alt="2. + stools and tables"><br><sub>2. + stools and tables</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="docs/pictures/layer-3.jpg" alt="3. + the stall"><br><sub>3. + the stall</sub></td><td width="50%" valign="top"><img src="docs/pictures/layer-4.jpg" alt="4. + the awning"><br><sub>4. + the awning</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="docs/pictures/place-alley.jpg" alt="5. + people, pots, food and buttons"><br><sub>5. + people, pots, food and buttons</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/layer-1.jpg" alt="Game screen: 1. The street far away"><br><sub>1. The street far away</sub></td><td width="50%" valign="top"><img src="docs/pictures/layer-2.jpg" alt="Game screen: 2. + stools and tables"><br><sub>2. + stools and tables</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/layer-3.jpg" alt="Game screen: 3. + the stall"><br><sub>3. + the stall</sub></td><td width="50%" valign="top"><img src="docs/pictures/layer-4.jpg" alt="Game screen: 4. + the awning"><br><sub>4. + the awning</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/place-alley.jpg" alt="Game screen: 5. + people, pots, food and buttons"><br><sub>5. + people, pots, food and buttons</sub></td></tr>
 </table>
 
 Because every layer is its own picture, a pot can change when you buy a better one, and people can walk behind a table.
@@ -249,8 +249,8 @@ People walk in, sit, wait, eat and leave.
 Version 1 had one flat empty stall and a title with everything painted into it. Version 2 split things apart.
 
 <table>
-<tr><td width="50%" valign="top"><img src="docs/pictures/old-stall.jpg" alt="Before: one flat picture for the stall"><br><sub>Before: one flat picture for the stall</sub></td><td width="50%" valign="top"><img src="docs/pictures/layer-4.jpg" alt="After: layers, with room for people and upgrades"><br><sub>After: layers, with room for people and upgrades</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="docs/pictures/old-title.jpg" alt="Before: the old title picture"><br><sub>Before: the old title picture</sub></td><td width="50%" valign="top"><img src="docs/pictures/new-title-art.jpg" alt="After: clean title art, food and words are added by the game"><br><sub>After: clean title art, food and words are added by the game</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/old-stall.jpg" alt="Game screen: Before: one flat picture for the stall"><br><sub>Before: one flat picture for the stall</sub></td><td width="50%" valign="top"><img src="docs/pictures/layer-4.jpg" alt="Game screen: After: layers, with room for people and upgrades"><br><sub>After: layers, with room for people and upgrades</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/pictures/old-title.jpg" alt="Game screen: Before: the old title picture"><br><sub>Before: the old title picture</sub></td><td width="50%" valign="top"><img src="docs/pictures/new-title-art.jpg" alt="Game screen: After: clean title art, food and words are added by the game"><br><sub>After: clean title art, food and words are added by the game</sub></td></tr>
 </table>
 
 ### 6. The day, hour by hour (2026-12-26)
