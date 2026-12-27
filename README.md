@@ -27,7 +27,7 @@ The pictures on this page are the real game, set up with a test save. In the mov
 
 ![First person scooter ride down a street, with the order, a small map, a speedometer, BRAKE and BOOST](docs/pictures/scooter.jpg)
 
-**Build up your stall.** Cô Ba sells better pots, grills and pretty things. Every upgrade shows in the kitchen.
+**Build up your stall.** Cô Ba sells better pots, grills and pretty things. Almost every upgrade shows in the kitchen.
 
 <p align="center">
 <img src="docs/pictures/upgrades-before.jpg" width="49%" alt="Before upgrades: a clay pot, a small grill and a simple coffee filter">
@@ -160,6 +160,8 @@ Cook times, prices, how long guests wait and how hard the stars are all live in 
 
 The game speaks English and Vietnamese. Lines are in [src/data/text.js](src/data/text.js) and [src/view/words.js](src/view/words.js), with each key once per language. Change both, then run the tests: they fail if a line is missing in one of them. A third language needs more: `setLang()` and the two language buttons only know these two.
 
+Found a bug or made a good level? Open an issue or send a pull request.
+
 ## Tests
 
 ```bash
@@ -192,6 +194,7 @@ The others are in `test/page/`: load, saving, words, sound, feel, speed, phone, 
   - Trống cơm, folk song from northern Vietnam
   - Bắc kim thang, children's folk song from southern Vietnam
   - Lý ngựa ô, folk song from southern Vietnam
+- Built with Claude
 - Fonts: [Baloo 2](https://github.com/EkType/Baloo2) and [Bungee](https://github.com/djrrb/Bungee), both SIL Open Font License
 
 The code and art made for this game are MIT, see [LICENSE](LICENSE). Download it, change it, share it. The fonts keep their own license, which is in `assets/fonts/`.

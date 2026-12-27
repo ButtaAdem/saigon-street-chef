@@ -1,5 +1,7 @@
 # Art notes
 
+> Working notes from building the game, newest changes at the end of each part. Crossed out means it changed. The original pictures (`Assets/reference/`) are not in this repo.
+
 World is 1344 x 756. Pictures are stored at 2x. All numbers below are world units.
 
 ## Files
