@@ -1,6 +1,6 @@
 # How to add a level
 
-You need Node (nodejs.org). Open a terminal in the `Source` folder, where this file is.
+You need Node (nodejs.org). Open a terminal in the folder of the game, where this file is.
 
 1. Let the tool write the line: `node tools/levels.mjs new river "Lucky Friday"`
    It says which file and which line. The new level is the last one there, right above `],`.
